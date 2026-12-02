@@ -48,3 +48,7 @@ A beat-your-best relay mode (tired creatures rest at camp while the next one run
 ## Credits
 
 Creatures and art are original, drawn in code. Music made with Lyria in the Gemini app.
+
+## More
+
+Other things I've built, and how: https://daynwj.github.io/ai/apps/
